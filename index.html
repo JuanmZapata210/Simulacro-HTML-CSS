@@ -29,9 +29,11 @@
     </nav>
   </header>
   <main>
-    <section class="px-13 grid grid-cols-2 items-center border-b border-b-mauve-400 py-3">
+    <!--Portada-->
+    <section class="px-13 grid grid-cols-2 items-center border-b border-b-gray-400 py-3">
       <div>
-        <p class="mb-3 border rounded-2xl p-1.5 justify-self-start text-amber-300 bg-amber-500/15">Asesoría Penal y Investigación Privada</p>
+        <p class="mb-3 border rounded-2xl p-1.5 justify-self-start text-amber-300 bg-amber-500/15">Asesoría Penal y
+          Investigación Privada</p>
         <h1 class="text-4xl font-bold mb-3">Defensa estratégica respaldada por evidencia real</h1>
         <p class="mb-3">
           Combinamos rigor jurídico, peritaje policial y análisis investigativo
@@ -43,8 +45,179 @@
         </div>
       </div>
       <div class="border rounded-2xl p-6 flex flex-col items-center gap-3 justify-self-center">
-        <img class="w-25" src="src/assets/courthouse.png" alt="Ilustración de un tribunal judicial">
+        <img class="w-25" src="src/assets/courthouse.png" alt="">
         <p class="text-amber-300 font-bold">Respaldo Legal Integral</p>
+      </div>
+    </section>
+
+    <!--Area de practica y peritaje-->
+    <section class="py-5 border-b border-b-gray-400">
+      <div class="mt-3 mb-4 flex flex-col items-center">
+        <p class="text-amber-300 font-bold">Especialidades</p>
+        <h2 class="text-2xl font-bold">Áreas de Práctica y Peritaje</h2>
+        <p>Cuatro pilares fundamentales con atención personalizada y seguimiento continuo.</p>
+      </div>
+      <div class="grid grid-cols-4 gap-3 p-5 ">
+        <article class="border rounded-2xl p-5 bg-mist-700">
+          <img class="w-20 bg-slate-900 border-slate-900 rounded-2xl mb-3" src="src/assets/courthouse.png" alt="" />
+          <h3>Litigio en Tribunales</h3>
+          <p>Representación técnica en audiencias, recursos de apelación y defensa constitucional.</p>
+          <p>
+            <small>
+              Fuente:
+              <a class="text-amber-300" href="">
+                Flaticon — Hilmy Abiyyu A.
+              </a>
+            </small>
+          </p>
+        </article>
+
+        <article class="border rounded-2xl p-5 bg-mist-700">
+          <img class="w-20 bg-slate-900 border-slate-900 rounded-2xl mb-3" src="src/assets/detective.png" alt="" />
+          <h3>Investigación Privada</h3>
+          <p>
+            Recolección lícita de pruebas, reconstrucción de hechos y análisis
+            documental.
+          </p>
+          <p>
+            <small>
+              Fuente:
+              <a class="text-amber-300" href="">
+                Flaticon — Hilmy Abiyyu A.
+              </a>
+            </small>
+          </p>
+        </article>
+
+        <article class="border rounded-2xl p-5 bg-mist-700">
+          <img class="w-20 bg-slate-900 border-slate-900 rounded-2xl mb-3" src="src/assets/policia.png" alt="" />
+          <h3>Auditoría Policial</h3>
+          <p>
+            Revisión de cadenas de custodia, actas de detención y cumplimiento
+            de protocolos.
+          </p>
+          <p>
+            <small>
+              Fuente:
+              <a class="text-amber-300" href="">
+                Flaticon — Hilmy Abiyyu A.
+              </a>
+            </small>
+          </p>
+        </article>
+
+        <article class="border rounded-2xl p-5 bg-mist-700">
+          <img class="w-20 bg-slate-900 border-slate-900 rounded-2xl mb-3" src="src/assets/esposas.png" alt="" />
+          <h3>Defensa Penal Urgente</h3>
+          <p>
+            Asistencia inmediata ante detenciones, medidas cautelares y procesos
+            penales.
+          </p>
+          <p>
+            <small>
+              Fuente:
+              <a class="text-amber-300" href="">
+                Flaticon — Hilmy Abiyyu A.
+              </a>
+            </small>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!--Carrusel-->
+    <section>
+      <div class="mt-3 mb-4 flex flex-col items-center">
+        <p class="text-amber-300 font-bold">Recorrido visual</p>
+        <h2 class="text-2xl font-bold">Nuestros Recursos en Accion</h2>
+        <p>Desliza entre los cuatro ejes operativos utilizando los controles de carrusel</p>
+      </div>
+
+
+      <div class="carrusel w-75 flex flex-col items-center mx-auto border rounded-2xl">
+        <input type="radio" name="carrusel" id="slide-1" checked />
+        <input type="radio" name="carrusel" id="slide-2" />
+        <input type="radio" name="carrusel" id="slide-3" />
+        <input type="radio" name="carrusel" id="slide-4" />
+
+        <article class="slide s1 justify-be items-center w-full px-4">
+          <div class="flex items-center">
+            <label for="slide-4" class="cursor-pointer">&lt;</label>
+          </div>
+          <div class="flex flex-col items-center gap-5">
+            <img src="src/assets/courthouse.png" alt="Sede Judicial" />
+            <div>
+              <h3>01. Sede Judicial</h3>
+              <p>Estrategia procesal sólida ante juzgados y tribunales colegiados.</p>
+              <p><small>Fuente: Hilmy Abiyyu A. (Flaticon)</small></p>
+            </div>
+          </div>
+          <div class="flex items-center">
+            <label for="slide-2" class="cursor-pointer">&gt;</label>
+          </div>
+        </article>
+
+        <!-- Slide 2 -->
+        <article class="slide s2 justify-between items-center w-full px-4">
+          <div class="flex items-center">
+            <label for="slide-1" class="cursor-pointer">&lt;</label>
+          </div>
+          <div class="flex flex-col items-center gap-5">
+            <img src="src/assets/detective.png" alt="Investigación Privada" />
+            <div>
+              <h3>02. Investigación Privada</h3>
+              <p>Recolección lícita de pruebas, reconstrucción de hechos y análisis documental.</p>
+              <p><small>Fuente: Hilmy Abiyyu A. (Flaticon)</small></p>
+            </div>
+          </div>
+          <div class="flex items-center">
+            <label for="slide-3" class="cursor-pointer">&gt;</label>
+          </div>
+        </article>
+
+        <!-- Slide 3 -->
+        <article class="slide s3 justify-between items-center w-full px-4">
+          <div class="flex items-center">
+            <label for="slide-2" class="cursor-pointer">&lt;</label>
+          </div>
+          <div class="flex flex-col items-center gap-5">
+            <img src="src/assets/policia.png" alt="Auditoría Policial" />
+            <div>
+              <h3>03. Auditoría Policial</h3>
+              <p>Revisión de cadenas de custodia, actas de detención y cumplimiento de protocolos.</p>
+              <p><small>Fuente: Hilmy Abiyyu A. (Flaticon)</small></p>
+            </div>
+          </div>
+          <div class="flex items-center">
+            <label for="slide-4" class="cursor-pointer">&gt;</label>
+          </div>
+        </article>
+
+        <!-- Slide 4 -->
+        <article class="slide s4 justify-between items-center w-full px-4">
+          <div class="flex items-center">
+            <label for="slide-3" class="cursor-pointer">&lt;</label>
+          </div>
+          <div class="flex flex-col items-center gap-5">
+            <img src="src/assets/esposas.png" alt="Defensa Penal Urgente" />
+            <div>
+              <h3>04. Defensa Penal Urgente</h3>
+              <p>Asistencia inmediata ante detenciones, medidas cautelares y procesos penales.</p>
+              <p><small>Fuente: Hilmy Abiyyu A. (Flaticon)</small></p>
+            </div>
+          </div>
+          <div class="flex items-center">
+            <label for="slide-1" class="cursor-pointer">&gt;</label>
+          </div>
+        </article>
+
+        <!-- Puntos de navegación -->
+        <div class="puntos">
+          <label for="slide-1">●</label>
+          <label for="slide-2">●</label>
+          <label for="slide-3">●</label>
+          <label for="slide-4">●</label>
+        </div>
       </div>
     </section>
   </main>
