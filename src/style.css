@@ -32,6 +32,7 @@ button:hover{
   color: var(--color-on-accent);
   background-color: var(--color-accent);
 }
+
 /* 1. Esconde los 4 slides (y los circulitos de los radio) */
 .carrusel input[type="radio"],
 .carrusel .slide {
@@ -44,4 +45,54 @@ button:hover{
 #slide-3:checked ~ .s3,
 #slide-4:checked ~ .s4 {
   display: flex;
+}
+
+body{
+  background-color: var(--color-bg);
+  background-image: radial-gradient(
+    circle at 10% 10%,               /* 1. Forma y ubicación */
+    rgba(190, 242, 100, 0.25) 0%,
+    rgba(190, 242, 100, 0.18) 5%,  /* 2. Color y fuerza en el centro */
+    transparent 50%
+  );
+}
+
+/* 1. El contenedor hace la forma de cápsula y reparte el espacio */
+.form-correo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+  max-width: 420px;             /* Ancho máximo de la barra */
+  margin: 0 auto;               /* Lo centra en pantalla */
+  padding: 5px 5px 5px 18px;    /* Espacio interno (más a la izquierda para el texto) */
+  
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;         /* Bordes completamente redondos (forma de píldora) */
+  background-color: transparent;
+}
+
+/* 2. El input queda invisible y ocupa todo el espacio sobrante a la izquierda */
+.form-correo input {
+  flex: 1;                      /* Empuja al botón hasta el borde derecho */
+  background: transparent;
+  border: none;
+  outline: none;                /* Quita el recuadro azul al hacer clic */
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.form-correo input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* 3. El botón verde lima a la derecha */
+.form-correo button {
+  background-color: #bef264;
+  color: #0e1420;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 24px;
+  font-weight: bold;
+  cursor: pointer;
 }
